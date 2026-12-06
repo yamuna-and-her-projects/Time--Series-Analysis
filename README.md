@@ -1,6 +1,18 @@
 
 # Time Series Analysis and Forecasting using Python
 
+A little project, a valuable learning experience! 
+
+This project was developed as the final project of the 5-Day Time Series Forecasting Bootcamp conducted by DevTown.
+
+As part of my Fourth Semester, I'm currently studying Time Series Analysis and Forecasting as one of my core subjects. Working on this project gave me an opportunity to explore the practical implementation of these concepts using Python.
+
+The project focuses on Sales Analysis and Forecasting, covering monthly sales trends, moving averages, percentage growth, Linear Regression and future sales predictions.
+
+I'm glad to have gained this experience and look forward to exploring more practical applications of Data Science and Python! ✨☺️
+
+-----------------------------------------------------------------------------
+
 ## Project Overview
 This project focuses on analyzing historical sales data using Time Series Analysis techniques. It identifies sales trends, calculates moving averages, and predicts future sales for the next six months using Linear Regression.
 
